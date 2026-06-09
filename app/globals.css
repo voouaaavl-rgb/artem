@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-dim: #8B6E2F;
+  --ink: #0D0D0D;
+  --ink-mid: #1A1A1A;
+  --ink-soft: #2A2A2A;
+  --smoke: #F7F3EC;
+  --smoke-mid: #EDE8DF;
+  --text-muted: #666260;
+  --text-body: #2C2824;
+  --seat-avail: #C9A84C;
+  --seat-taken: #3A3632;
+  --seat-selected: #E8C97A;
+  --seat-hover: #DDB95E;
+}
+
+* { box-sizing: border-box; }
+
+html { font-family: 'Inter', sans-serif; }
+
+body {
+  background: var(--ink);
+  color: var(--smoke);
+  min-height: 100vh;
+}
+
+.font-display { font-family: 'Playfair Display', serif; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ink-mid); }
+::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 3px; }
+
+/* Field focus ring */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 0 2px rgba(201, 168, 76, 0.2);
+}
